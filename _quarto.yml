@@ -1,20 +1,10 @@
 project:
-  type: website
-  output-dir: docs
-
-website:
-  title: "Rudransh Singh"
-  navbar:
-    left:
-      - href: index.qmd
-        text: Home
-      - href: project.qmd
-        text: Projects
-
+  type: default
+  output-dir: _site
 format:
   html:
-    theme:
-      - cosmo
-      - brand
-    css: styles.css
+    template: page.html
+    minimal: true
     toc: false
+    anchor-sections: false
+    section-divs: false

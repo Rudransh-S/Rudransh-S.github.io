@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rudransh-s.github.io/sitemap.xml

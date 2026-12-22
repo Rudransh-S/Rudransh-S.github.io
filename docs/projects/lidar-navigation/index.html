@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--portfolio-->
+<title>3D LiDAR Mapping &amp; Navigation System | Rudransh Singh</title>
+<meta name="description" content="A navigation pipeline combines 3D laser scans with inertial measurements to estimate motion and generate a 2D map for path planning and tracking.">
+<meta property="og:title" content="3D LiDAR Mapping &amp; Navigation System | Rudransh Singh">
+<meta property="og:description" content="A navigation pipeline combines 3D laser scans with inertial measurements to estimate motion and generate a 2D map for path planning and tracking.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://rudransh-s.github.io/assets/profile/rudransh.jpg">
+<meta property="og:url" content="https://rudransh-s.github.io/projects/lidar-navigation/">
+<link rel="canonical" href="https://rudransh-s.github.io/projects/lidar-navigation/">
+<link rel="icon" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header><div class="wrap"><div class="brand">Rudransh Singh</div>
+        <nav aria-label="Main"><a href="/">Home</a><a href="/projects/" aria-current="page">Projects</a></nav></div></header><main class="wrap detail">
+<h1>3D LiDAR Mapping &amp; Navigation System</h1><div class="meta">Robotics Club, IIT Delhi · ABU Robocon 2026 · December 2025 – January 2026</div>
+    <p class="lead">A navigation pipeline combines 3D laser scans with inertial measurements to estimate motion and generate a 2D map for path planning and tracking.</p><div class="links"></div><p class="domains">Unitree 3D LiDAR · FAST-LIO · OctoMap · ROS 2 · Nav2</p>
+<h2 id="localisation-and-mapping">Localisation and mapping</h2>
+<p>I fused Unitree LiDAR point clouds with IMU measurements using FAST-LIO to produce gravity-aligned odometry and point clouds.</p>
+<p>I built an OctoMap pipeline that ray-casts the points into a 3D occupancy tree. Projecting the tree onto a plane produced a 2D occupancy map for ground navigation.</p>
+<h2 id="path-planning-and-tracking">Path planning and tracking</h2>
+<p>I integrated the map into the Nav2 costmap. The planner generated paths through the mapped environment, and the controller published velocity commands to track them.</p>
+<a href="/projects/">← Back to projects</a>
+</main><footer><div class="wrap">© 2026 Rudransh Singh</div></footer>
+</body>
+</html>

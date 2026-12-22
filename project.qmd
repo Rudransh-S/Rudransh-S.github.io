@@ -1,6 +1,5 @@
----
-title: "Projects"
-format:
-    html:
-        page-layout: full
----
+# Projects
+
+My projects range from mechanical design and embedded electronics to robot perception, planning and control.
+
+{{catalogue}}

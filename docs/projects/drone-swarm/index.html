@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--portfolio-->
+<title>Synchronized Multi-Drone Swarm | Rudransh Singh</title>
+<meta name="description" content="Four drones fly coordinated formations using an overhead camera for feedback. Hardware trials recorded a formation RMS error of 3 cm and a synchronisation spread of 0.02 seconds.">
+<meta property="og:title" content="Synchronized Multi-Drone Swarm | Rudransh Singh">
+<meta property="og:description" content="Four drones fly coordinated formations using an overhead camera for feedback. Hardware trials recorded a formation RMS error of 3 cm and a synchronisation spread of 0.02 seconds.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://rudransh-s.github.io/assets/profile/rudransh.jpg">
+<meta property="og:url" content="https://rudransh-s.github.io/projects/drone-swarm/">
+<link rel="canonical" href="https://rudransh-s.github.io/projects/drone-swarm/">
+<link rel="icon" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header><div class="wrap"><div class="brand">Rudransh Singh</div>
+        <nav aria-label="Main"><a href="/">Home</a><a href="/projects/" aria-current="page">Projects</a></nav></div></header><main class="wrap detail">
+<h1>Synchronized Multi-Drone Swarm</h1><div class="meta">Robotics Club, IIT Delhi · Inter IIT Tech Meet 15.0 · November – December 2026</div>
+    <p class="lead">Four drones fly coordinated formations using an overhead camera for feedback. Hardware trials recorded a formation RMS error of 3 cm and a synchronisation spread of 0.02 seconds.</p><div class="links"></div><figure><video controls="" playsinline="" poster="/assets/videos/drone-swarm.jpg" preload="metadata" aria-label="Indoor flight test with two drones flying above floor markers." src="/assets/videos/drone-swarm.mp4"></video><figcaption>Indoor flight test with two drones flying above floor markers.</figcaption></figure><p class="domains">ROS 2 · ArUco · PnP · CAPT · Gazebo SITL</p>
+<h2 id="problem-statement">Problem statement</h2>
+<p>How can a group of drones reach a new formation at the same time while maintaining safe separation? Accurate position estimates are especially important when motion blurs the markers used to track the drones.</p>
+<h2 id="technical-approach">Technical approach</h2>
+<p>The Drona Aviation challenge at Inter IIT Tech Meet 15.0 called for synchronised flight.</p>
+<p>An overhead camera detects ArUco markers. Perspective-n-Point (PnP) estimates pose, and a Kalman filter estimates height. The vision pipeline runs at 30 frames per second, while the position-hold controller runs at 286 Hz.</p>
+<p>The team used CAPT to assign destinations and plan coordinated paths, with minimum-jerk trajectories for smooth motion. Control barrier functions impose separation constraints.</p>
+<h2 id="my-contributions">My contributions</h2>
+<p>I used ArUco markers and PnP to track four drones for closed-loop control. I built a 10 Hz global planner and a 50 Hz local planner, and used control barrier functions and geofencing to maintain separation.</p>
+<p>I also built a graphical interface for mission planning, flight control, drone calibration and log replay. It included an emergency stop with a response time of 0.09 seconds.</p>
+<h2 id="challenges-and-solutions">Challenges and solutions</h2>
+<p>At 1.6 m/s, a drone travels about 5.3 cm during a 33.3 ms exposure. Shortening the exposure to 3.7 ms brings that distance down to about 5.9 mm, an 88.9% reduction in motion during exposure.</p>
+<h2 id="results-and-validation">Results and validation</h2>
+<p>The hardware results below include fault testing for loss of the Wi-Fi link. The team also validated the system in Gazebo using software-in-the-loop simulation with up to ten drones.</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Measurement</th>
+<th style="text-align: right;">Team result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">XY localisation error</td>
+<td style="text-align: right;">≈ 1.5 cm</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Detection rate</td>
+<td style="text-align: right;">&gt; 99%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Formation RMS error</td>
+<td style="text-align: right;">3.0 cm</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Synchronisation lag spread</td>
+<td style="text-align: right;">0.02 s</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Minimum separation</td>
+<td style="text-align: right;">0.34 m</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Fault tests passed</td>
+<td style="text-align: right;">8 of 8</td>
+</tr>
+</tbody>
+</table>
+<a href="/projects/">← Back to projects</a>
+</main><footer><div class="wrap">© 2026 Rudransh Singh</div></footer>
+</body>
+</html>

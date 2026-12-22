@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--portfolio-->
+<title>Vision-Based Object Verification Pipeline | Rudransh Singh</title>
+<meta name="description" content="A robotic pick-and-place system uses colour and depth images to locate boxes, correct their orientation and classify each observation as real, fake or absent.">
+<meta property="og:title" content="Vision-Based Object Verification Pipeline | Rudransh Singh">
+<meta property="og:description" content="A robotic pick-and-place system uses colour and depth images to locate boxes, correct their orientation and classify each observation as real, fake or absent.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://rudransh-s.github.io/assets/profile/rudransh.jpg">
+<meta property="og:url" content="https://rudransh-s.github.io/projects/dinov2/">
+<link rel="canonical" href="https://rudransh-s.github.io/projects/dinov2/">
+<link rel="icon" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header><div class="wrap"><div class="brand">Rudransh Singh</div>
+        <nav aria-label="Main"><a href="/">Home</a><a href="/projects/" aria-current="page">Projects</a></nav></div></header><main class="wrap detail">
+<h1>Vision-Based Object Verification Pipeline</h1><div class="meta">Robotics Club, IIT Delhi · March – April 2026</div>
+    <p class="lead">A robotic pick-and-place system uses colour and depth images to locate boxes, correct their orientation and classify each observation as real, fake or absent.</p><div class="links"></div><p class="domains">Intel RealSense · RGB-D · DINOv2</p>
+<h2 id="finding-and-aligning-box-faces">Finding and aligning box faces</h2>
+<p>I combined colour masks in HSV and RGB with edges detected from abrupt changes in depth. Once the pipeline isolated a box face, I warped it into a square crop so the classifier could compare views taken from different angles.</p>
+<h2 id="object-verification">Object verification</h2>
+<p>I used DINOv2 to encode each crop as a feature vector. Rank-weighted voting gave closer matches more influence over the classification. A confidence threshold helped reject uncertain matches to reduce false positives.</p>
+<a href="/projects/">← Back to projects</a>
+</main><footer><div class="wrap">© 2026 Rudransh Singh</div></footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "Rudransh Singh",
+  "photo": "/assets/profile/rudransh.jpg",
+  "affiliation": "IIT Delhi",
+  "description": "Rudransh Singh, undergraduate at IIT Delhi working on robotic perception, autonomous navigation and multi-robot coordination.",
+  "intro": [
+    "Hi, I’m Rudransh. I’m pursuing a B.Tech. in Production and Industrial Engineering in the Department of Mechanical Engineering at IIT Delhi.",
+    "I’m interested in how robots perceive, learn from and interact with complex physical environments. At the Robotics Club at IIT Delhi, I’ve worked on autonomous ground vehicles, multi-drone systems, robotic perception and terrain-adaptive locomotion."
+  ],
+  "beyond": ""
+}

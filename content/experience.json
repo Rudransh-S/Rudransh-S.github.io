@@ -1,0 +1,5 @@
+[
+  {"organisation":"Inter IIT Tech Meet 15.0","role":"Competition participant","dates":"December 2026","description":"Worked on synchronising multiple drones for the Drona Aviation challenge.","project":"drone-swarm"},
+  {"organisation":"ABU Robocon","role":"Competition participant","dates":"2026","description":"Worked on robotic mechanisms and autonomous systems.","project":"robocon"},
+  {"organisation":"Robotics Club, IIT Delhi","role":"Member","dates":"Ongoing","description":"Working on autonomous navigation for the IGVC ground vehicle.","project":"igvc"}
+]
