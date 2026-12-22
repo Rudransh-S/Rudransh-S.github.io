@@ -4,7 +4,9 @@ Personal academic site for Rudransh Singh at [rudransh-s.github.io](https://rudr
 
 ## Preview and build
 
-Run these commands from the repository root. Previewing existing output requires only Python 3.
+From the repository root, run `quarto preview` and open the URL printed in the terminal. Stop with Ctrl+C. Quarto runs `python3 build.py --preview` to assemble the site in `_site/`. Restart preview after changing JSON, Markdown or media if the browser does not refresh.
+
+To inspect the exact GitHub Pages output after a build, serve `docs/` with Python 3. Opening the HTML directly from Finder will break site-root asset paths.
 
 ```sh
 python3 -m http.server 8765 --bind 127.0.0.1 --directory docs
@@ -18,7 +20,7 @@ python3 build.py
 python3 check.py
 ```
 
-Refresh the browser after rebuilding. The Python wrapper stages the QMD templates, Markdown and JSON in a temporary directory, runs Quarto there and copies the resulting pages into docs/. A bare quarto preview skips the content assembly. The check script verifies local references, project counts, navigation, headings and sitemap entries.
+Refresh the browser after rebuilding. The Python wrapper stages the QMD templates, Markdown and JSON in a temporary directory, runs Quarto there and copies the resulting pages into docs/. The wrapper uses _render.yml inside the temporary directory so the preview hook does not call itself. The check script verifies local references, project counts, navigation, headings and sitemap entries.
 
 ## Personal information and presentation
 

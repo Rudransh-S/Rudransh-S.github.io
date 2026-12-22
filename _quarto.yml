@@ -1,10 +1,10 @@
 project:
   type: default
   output-dir: _site
+  render:
+    - index.qmd
+    - project.qmd
+  post-render: python3 build.py --preview
 format:
   html:
-    template: page.html
     minimal: true
-    toc: false
-    anchor-sections: false
-    section-divs: false

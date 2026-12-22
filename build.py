@@ -4,6 +4,7 @@ import json
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 from html import escape as esc
 from pathlib import Path
@@ -142,7 +143,7 @@ def article(p):
 
 
 def build(stage):
-    shutil.copy(ROOT / "_quarto.yml", stage)
+    shutil.copy(ROOT / "_render.yml", stage / "_quarto.yml")
     template = (ROOT / "page.html").read_text()
     routes = []
 
@@ -207,5 +208,9 @@ def build(stage):
 
 
 if __name__ == "__main__":
+    if sys.argv[1:] == ["--preview"]:
+        # Quarto serves _site. Keep preview writes separate from the published tree.
+        OUT = ROOT / "_site"
+        shutil.copytree(ROOT / "docs/assets", OUT / "assets", dirs_exist_ok=True)
     with tempfile.TemporaryDirectory() as directory:
         build(Path(directory))
